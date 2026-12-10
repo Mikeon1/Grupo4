@@ -59,7 +59,7 @@ import java.util.Random;
                 inimigos.add(new Inimigo(x, y));
             }
         }
-
+ 
         @Override
         public void run() {
 
