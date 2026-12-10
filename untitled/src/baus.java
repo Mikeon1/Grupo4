@@ -24,7 +24,7 @@ public class baus {
         int sorteio = probabilidade.nextInt(100);
         return sorteio < chanceDeAbrir;
        }
-
+ 
 
 
 
