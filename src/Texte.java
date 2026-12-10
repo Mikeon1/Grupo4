@@ -1,4 +1,4 @@
-public class Texte {
+/*public class Texte {
 
     public static void main(String[] Args) {
 
@@ -22,4 +22,4 @@ public class Texte {
 
     }
 
-    }
+    }*/
